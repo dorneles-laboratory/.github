@@ -8,10 +8,7 @@ Explorando tecnologia, engenharia e ciência através de sistemas, ferramentas e
 
 <br>
 
-<img src="https://img.shields.io/badge/Pesquisa-%F0%9F%94%AC-purple?style=for-the-badge" alt="Pesquisa" />
-<img src="https://img.shields.io/badge/Engenharia-%E2%9A%99%EF%B8%8F-blue?style=for-the-badge" alt="Engenharia" />
-<img src="https://img.shields.io/badge/Software-%F0%9F%92%BB-green?style=for-the-badge" alt="Software" />
-<img src="https://img.shields.io/badge/Open%20Source-%E2%9C%A8-orange?style=for-the-badge" alt="Open Source" />
+<img src="https://img.shields.io/badge/Pesquisa-%F0%9F%94%AC-purple?style=for-the-badge" alt="Pesquisa" /> <img src="https://img.shields.io/badge/Engenharia-%E2%9A%99%EF%B8%8F-blue?style=for-the-badge" alt="Engenharia" /> <img src="https://img.shields.io/badge/Software-%F0%9F%92%BB-green?style=for-the-badge" alt="Software" /> <img src="https://img.shields.io/badge/Open%20Source-%E2%9C%A8-orange?style=for-the-badge" alt="Open Source" />
 
 </div>
 
@@ -42,23 +39,14 @@ O **SRM (Solid Rocket Motor Simulator)** é uma aplicação desktop para simula�
 O sistema foi projetado para substituir cálculos legados baseados em planilhas por um ambiente de engenharia moderno, rastreável e de alto desempenho.
 
 <a href="https://srm.dorneles.dev/">
-<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" />
-<img src="https://img.shields.io/badge/Disponível-22C55E?style=for-the-badge" alt="Disponível" />
-<img src="https://img.shields.io/badge/Experimental-8B5CF6?style=for-the-badge" alt="Experimental" />
-<img src="https://img.shields.io/badge/Open%20Source-%E2%9C%A8-orange?style=for-the-badge" alt="Open Source" />
+<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" /> <img src="https://img.shields.io/badge/Disponível-22C55E?style=for-the-badge" alt="Disponível" /> <img src="https://img.shields.io/badge/Experimental-8B5CF6?style=for-the-badge" alt="Experimental" /> <img src="https://img.shields.io/badge/Open%20Source-%E2%9C%A8-orange?style=for-the-badge" alt="Open Source" />
 </a>
 
 <br>
 
-<img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-<img src="https://img.shields.io/badge/Spring%20Boot-3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" /> <img src="https://img.shields.io/badge/Spring%20Boot-3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 
-<br><br>
+<br>
 
 <a href="https://github.com/dorneles-laboratory/solid-rocket-motor-simulator">
 <img src="https://img.shields.io/badge/Ver%20Projeto-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver Projeto" />
@@ -79,20 +67,12 @@ O sistema foi projetado para substituir cálculos legados baseados em planilhas 
 O projeto foca em manutenibilidade, arquitetura modular, autenticação, gestão de dados e infraestrutura de backend escalável.
 
 <a href="https://health.dorneles.dev">
-<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" />
-<img src="https://img.shields.io/badge/Disponível-22C55E?style=for-the-badge" alt="Disponível" />
-<img src="https://img.shields.io/badge/Experimental-8B5CF6?style=for-the-badge" alt="Experimental" />
+<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" /> <img src="https://img.shields.io/badge/Disponível-22C55E?style=for-the-badge" alt="Disponível" /> <img src="https://img.shields.io/badge/Experimental-8B5CF6?style=for-the-badge" alt="Experimental" />
 </a>
 
 <br>
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 
 <br><br>
 
@@ -115,19 +95,12 @@ O **PGI-PROA** é uma plataforma projetada para apoiar fluxos de trabalho acadê
 O projeto combina tecnologias web modernas com uma arquitetura de backend estruturada para criar uma base confiável para sistemas acadêmicos.
 
 <!-- <a href="https://github.com/dorneles-laboratory/pgi-proa"> -->
-<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" />
-<img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
+<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" /> <img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
 <!-- </a> -->
 
 <br>
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 
 <br><br>
 
@@ -150,19 +123,12 @@ O projeto combina tecnologias web modernas com uma arquitetura de backend estrut
 O projeto visa reunir dados geoespaciais, propriedades rurais, informações ambientais e ferramentas inteligentes em uma plataforma unificada.
 
 <!-- <a href="https://github.com/dorneles-laboratory/sulflux"> -->
-<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" />
-<img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
+<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" /> <img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
 <!-- </a> -->
 
 <br>
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 
 <br><br>
 
@@ -185,20 +151,12 @@ O projeto visa reunir dados geoespaciais, propriedades rurais, informações amb
 O sistema permite o monitoramento de telas online em tempo real, aprovação de conteúdos pendentes e organização da programação de mídias categorizada por centros e prédios.
 
 <!-- <a href="https://github.com/dorneles-laboratory/murais-digitais"> -->
-<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" />
-<img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
+<img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-orange?style=for-the-badge" alt="Status: Em Desenvolvimento" /> <img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
 <!-- </a> -->
 
 <br>
 
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 
 <br><br>
 
@@ -221,20 +179,12 @@ O sistema permite o monitoramento de telas online em tempo real, aprovação de 
 A ferramenta combina métricas de progresso do semestre, gestão de rotina, calendário e um sistema de "captura inteligente" turbinado por IA para processar horas de estudo e reflexões acadêmicas automaticamente.
 
 <!-- <a href="https://github.com/dorneles-laboratory/academic-companion"> -->
-<img src="https://img.shields.io/badge/Em%20Planejamento-3B82F6?style=for-the-badge" alt="Em Planejamento" />
-<img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
+<img src="https://img.shields.io/badge/Em%20Planejamento-3B82F6?style=for-the-badge" alt="Em Planejamento" /> <img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
 <!-- </a> -->
 
 <br>
 
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 
 <br><br>
 
@@ -257,20 +207,12 @@ A ferramenta combina métricas de progresso do semestre, gestão de rotina, cale
 O projeto atua como um *status console* unificado, registrando uptime, incidentes e métricas de desempenho de centenas de serviços críticos espalhados por dezenas de instituições federais pelo país.
 
 <!-- <a href="https://github.com/dorneles-laboratory/federal-status"> -->
-<img src="https://img.shields.io/badge/Em%20Planejamento-3B82F6?style=for-the-badge" alt="Em Planejamento" />
-<img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
+<img src="https://img.shields.io/badge/Em%20Planejamento-3B82F6?style=for-the-badge" alt="Em Planejamento" /> <img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
 <!-- </a> -->
 
 <br>
 
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 
 <br><br>
 
@@ -293,20 +235,12 @@ Um espaço digital imersivo que consolida projetos de engenharia, métricas de o
 Focado em UI/UX sombria e navegação radial, o projeto reflete a integração fluida entre o desenvolvimento frontend e serviços de dados complexos do backend.
 
 <!-- <a href="https://github.com/dorneles-laboratory/portfolio"> -->
-<img src="https://img.shields.io/badge/Em%20Planejamento-3B82F6?style=for-the-badge" alt="Em Planejamento" />
-<img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
+<img src="https://img.shields.io/badge/Em%20Planejamento-3B82F6?style=for-the-badge" alt="Em Planejamento" /> <img src="https://img.shields.io/badge/Não%20Disponível-F7857C?style=for-the-badge" alt="Não Disponível" />
 <!-- </a> -->
 
 <br>
 
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
 
 <br><br>
 
@@ -331,10 +265,10 @@ Focado em UI/UX sombria e navegação radial, o projeto reflete a integração f
 |           Status          | Significado                                         |
 | :-----------------------: | --------------------------------------------------- |
 | 🟠 **Em Desenvolvimento** | Desenvolvimento ativo                               |
-|      🟢 **Concluído**     | Projeto finalizado                                  |
-|    🟣 **Experimental**    | Protótipo, pesquisa ou prova de conceito            |
+|       🟢 **Concluído**    | Projeto finalizado                                  |
+|     🟣 **Experimental**   | Protótipo, pesquisa ou prova de conceito            |
 |   🔵 **Em Planejamento**  | Projeto planejado, mas ainda não iniciado           |
-|    ⚪ **Não Disponível**   | Projeto existe, mas ainda não possui acesso público |
+|    ⚪ **Não Disponível**  | Projeto existe, mas ainda não possui acesso público |
 |      🔴 **Arquivado**     | Desenvolvimento encerrado                           |
 
 </div>
